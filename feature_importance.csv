@@ -1,0 +1,31 @@
+Feature,Importance
+tenure,0.1896746039283891
+TotalCharges,0.1580682828006647
+MonthlyCharges,0.09772406007189631
+InternetService_Fiber optic,0.08815539852956265
+Contract_Two year,0.07282591454514634
+PaymentMethod_Electronic check,0.05901861222506914
+OnlineSecurity_Yes,0.042043768789760655
+Contract_One year,0.040302454832134196
+TechSupport_Yes,0.025810777994263654
+TechSupport_No internet service,0.018051437369098054
+OnlineSecurity_No internet service,0.015760338691363306
+PaperlessBilling_Yes,0.015107724544719798
+SeniorCitizen,0.014872636201027615
+DeviceProtection_No internet service,0.014770094065312187
+StreamingTV_No internet service,0.013733359351077808
+StreamingMovies_No internet service,0.012933021276698363
+InternetService_No,0.011897206949336683
+OnlineBackup_No internet service,0.011250882772588282
+OnlineBackup_Yes,0.011121434834511253
+Dependents_Yes,0.010991570756220216
+MultipleLines_Yes,0.010671726544827962
+StreamingMovies_Yes,0.009087222020020443
+gender_Male,0.008926007209701466
+Partner_Yes,0.008881710917678302
+DeviceProtection_Yes,0.008640459942665372
+StreamingTV_Yes,0.007748876826470094
+PaymentMethod_Credit card (automatic),0.007409338472653851
+PaymentMethod_Mailed check,0.0073449190803175695
+MultipleLines_No phone service,0.004256265939322708
+PhoneService_Yes,0.0029198925175020073
